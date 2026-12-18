@@ -1,0 +1,11 @@
+# 令牌/密钥，绝不提交
+AGENTS.md
+.env
+*.token
+
+# 本地缓存
+__pycache__/
+*.pyc
+
+# 固件二进制（体积大，按 README 自行下载）
+*.bin
